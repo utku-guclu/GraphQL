@@ -12,7 +12,7 @@
   "description": "",
   "type": "module",
   "dependencies": {
-    "@apollo/server": "^4.10.4",
+    "@apollo/server": "^5.5.0",
     "graphql": "^16.8.1"
   },
   "devDependencies": {
